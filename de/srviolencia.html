@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <meta name="description" content="Dokumentation der Produktion von „Violencia“ von Sergio Rojas (SalsaOne): Arbeitsschritte, Screenshots aus der Session und eine gemeinsame Zeitleiste zum Vergleichen der Etappen.">
+  <title>Produktion in Arbeit | Allan Vega</title>
+  <link rel="icon" href="../Config/favicon.svg" type="image/svg+xml">
+  <link href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@6.4.0/css/all.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="../Config/styles.css">
+  <link rel="stylesheet" href="../Config/proceso.css">
+</head>
+<body class="proceso-page"
+      data-label-play="Abspielen"
+      data-label-pause="Pausieren"
+      data-label-mute="Stummschalten"
+      data-label-unmute="Ton einschalten"
+      data-label-error="Das Audio dieser Etappe konnte nicht geladen werden.">
+  <header class="site-header">
+    <div class="lang-switch" aria-label="Sprachen">
+      <a href="../es/srviolencia.html" title="Español" aria-label="Español">
+        <img src="../Config/ES.svg" alt="Español">
+      </a>
+      <a href="../en/srviolencia.html" title="English" aria-label="English">
+        <img src="../Config/EN.svg" alt="English">
+      </a>
+    </div>
+
+    <nav class="nav" aria-label="Hauptnavigation">
+      <a href="Startseite.html#" style="text-decoration: none;">
+        <h1 class="accent-hover">
+          <span>Allan Vega</span>
+        </h1>
+      </a>
+      <ul>
+        <li><a href="Startseite.html#sinfonica"><span class="icon"><i class="fas fa-drum"></i></span><span>Symphonische<br>Percussion</span></a></li>
+        <li><a href="Startseite.html#popular"><span class="icon"><i class="fa-solid fa-headphones"></i></span><span>Populäre<br>Percussion</span></a></li>
+        <li><a href="Startseite.html#arreglos"><span class="icon"><i class="fa-solid fa-music"></i></span><span>Arrangements<br>Komposition</span></a></li>
+        <li><a href="Startseite.html#docencia"><span class="icon"><i class="fa-solid fa-chalkboard-user"></i></span><span>Lehre und<br>Pädagogik</span></a></li>
+        <li><a href="Musikproduktion.html"><span class="icon"><i class="fa-solid fa-sliders"></i></span><span>Musik<br>produktion<br><span style="font-size: .8em;">(Aktuelles Projekt)</span></span></a></li>
+      </ul>
+    </nav>
+    <div class="divider"></div>
+  </header>
+
+  <main class="proceso-main">
+    <section class="hero" aria-labelledby="page-title">
+      <p class="hero-kicker">Produktionsdokumentation · 2026</p>
+      <h1 id="page-title">Produktion <span>in Arbeit</span></h1>
+      <p class="hero-project">Projekt: <strong>Violencia</strong><br>Kontakt: <strong>Sergio Rojas (SalsaOne)</strong></p>
+      <p class="hero-intro">Dieses Heft möchte einige der Prozesse der Produktion beschreiben und einen Vergleich zwischen verschiedenen „Schnitten“ oder Etappen des Prozesses anbieten.</p>
+    </section>
+
+    <!-- Projektübersicht: nach dem Player -->
+
+    <section class="player" id="player" aria-label="Etappen-Player">
+      <div class="player-inner">
+        <div class="player-row">
+          <button class="play-btn" id="playBtn" type="button" aria-label="Abspielen">
+            <i class="fas fa-play" aria-hidden="true"></i>
+          </button>
+          <div class="player-now">
+            <span class="player-label">Jetzt läuft</span>
+            <strong id="playerTitle">Pre-Comping</strong>
+            <small id="playerSubtitle">Etappe 1 von 5 · Ausgangspunkt</small>
+          </div>
+          <div class="player-progress">
+            <span class="time" id="currentTime">0:00</span>
+            <input type="range" id="seek" class="seek" min="0" max="100" step="0.01" value="0" aria-label="Wiedergabeposition">
+            <span class="time" id="duration">0:00</span>
+          </div>
+          <div class="volume">
+            <button id="muteBtn" type="button" aria-label="Stummschalten" aria-pressed="false">
+              <i class="fas fa-volume-high" aria-hidden="true"></i>
+            </button>
+            <input type="range" id="volume" min="0" max="100" step="1" value="90" aria-label="Lautstärke">
+          </div>
+        </div>
+        <div class="stage-tabs" role="group" aria-label="Produktionsetappen">
+          <button type="button" class="stage-tab" data-stage-tab="0" data-title="Pre-Comping" data-subtitle="Etappe 1 von 5 · Ausgangspunkt" aria-pressed="true"><span class="num">01</span> Pre-Comping</button>
+          <button type="button" class="stage-tab" data-stage-tab="1" data-title="Comping" data-subtitle="Etappe 2 von 5 · Take-Auswahl" aria-pressed="false"><span class="num">02</span> Comping</button>
+          <button type="button" class="stage-tab" data-stage-tab="2" data-title="Bereinigung" data-subtitle="Etappe 3 von 5 · Rauschen, Bleed und Intonation" aria-pressed="false"><span class="num">03</span> Bereinigung</button>
+          <button type="button" class="stage-tab" data-stage-tab="3" data-title="Mix" data-subtitle="Etappe 4 von 5 · Balance, Raum und Dynamik" aria-pressed="false"><span class="num">04</span> Mix</button>
+          <button type="button" class="stage-tab" data-stage-tab="4" data-title="Mastering" data-subtitle="Etappe 5 von 5 · Glue, Ceiling, Export" aria-pressed="false"><span class="num">05</span> Mastering</button>
+        </div>
+        <p class="sr-only" id="playerStatus" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <section class="project-sheet" aria-label="Projektübersicht">
+      <dl class="project-grid">
+        <div class="project-item"><dt>Werk</dt><dd>Violencia</dd></div>
+        <div class="project-item"><dt>Kontakt</dt><dd>Sergio Rojas (SalsaOne)</dd></div>
+        <div class="project-item"><dt>Genre</dt><dd>Cumbia</dd></div>
+        <div class="project-item"><dt>Rolle</dt><dd>Zusammenstellung, Editing, Mix und Mastering</dd></div>
+        <div class="project-item"><dt>DAW</dt><dd>PreSonus Studio One</dd></div>
+        <div class="project-item"><dt>Lieferung</dt><dd>WAV · 44,1 kHz / 24 Bit</dd></div>
+        <div class="project-item"><dt>Dauer</dt><dd>3:00</dd></div>
+      </dl>
+    </section>
+
+    <!-- ETAPPE 1 -->
+    <section class="stage is-active" id="etapa-1" data-stage-section="0" aria-labelledby="etapa-1-title">
+      <header class="stage-head">
+        <div class="stage-number" aria-hidden="true">01</div>
+        <div class="stage-heading">
+          <h2 id="etapa-1-title">Pre-Comping</h2>
+          <p class="stage-lead">Die rohe Session kam ohne Klick: mehr als acht Takes mit vierzehn Spuren auf der Zeitleiste, starkes Raum-Bleed und nur zwei Instrumente, die pro Linie isoliert waren. Bevor etwas ausgewählt werden konnte, musste dieses Material geordnet und eine gemeinsame zeitliche Referenz geschaffen werden.</p>
+        </div>
+        <button type="button" class="stage-listen" data-listen="0"><i class="fas fa-play"></i> Diese Etappe hören</button>
+      </header>
+      <div class="stage-body">
+        <div class="stage-copy">
+          <p>Der Ausgangspunkt war eine Ordnungsarbeit. Es ging nicht darum, einen Klang zu suchen, sondern alle Takes auf dieselbe Tempo-Map zu bringen, damit das Comping nicht ständig gegen Versätze kämpfen musste.</p>
+          <ul class="stage-list">
+            <li><strong>Ausgangsmaterial.</strong> Ausgangspunkt war die originale rohe Session: mehr als acht Takes mit vierzehn horizontal auf der Zeitleiste ausgerichteten Spuren, ohne Metronom und mit starkem Bleed, weil alle Instrumente denselben Raum nutzten; pro Linie waren nur zwei Instrumente isoliert.</li>
+            <li><strong>Tempo-Map.</strong> Mit <strong>Detect Tempo</strong> wurde auf dem Referenz-Take eine variable Tempo-Map erstellt, die das Fehlen des Klicks und die natürlichen Temposchwankungen der Interpretation auffing.</li>
+            <li><strong>Referenz-Take.</strong> <strong>Take 5</strong> wurde wegen seiner Tempo-Stabilität und seiner allgemeinen Klarheit gewählt und diente als Leitlinie für die Ausrichtung des übrigen Materials.</li>
+            <li><strong>Synchronisation.</strong> Das Material wurde in Takes aufgeteilt und mit <strong>Bend Markern</strong> und dem Synchronisationspunkt auf ein einziges Tempo gebracht; angestrebt waren überwiegend leichte Dehnungen ohne Artefakte.</li>
+            <li><strong>Takes pro Track.</strong> Die Session wurde in Takes pro Track umgewandelt, damit jedes Instrument separat gehört und bearbeitet werden konnte; damit war das Comping vorbereitet.</li>
+          </ul>
+        </div>
+        <figure class="stage-gallery" data-gallery data-base="../Config/MP/Violencia/Capturas/Etapa-01/" data-count="20" data-stage-name="Pre-Comping" data-alt-template="Pre-Comping: Screenshot {n} von 20">
+          <div class="gallery-frame">
+            <img class="gallery-layer is-front" src="../Config/MP/Violencia/Capturas/Etapa-01/01.jpg" alt="Pre-Comping: Screenshot 1 von 20" width="960" height="540" loading="eager">
+            <img class="gallery-layer" alt="" width="960" height="540" loading="lazy" aria-hidden="true">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ETAPPE 2 -->
+    <section class="stage" id="etapa-2" data-stage-section="1" aria-labelledby="etapa-2-title">
+      <header class="stage-head">
+        <div class="stage-number" aria-hidden="true">02</div>
+        <div class="stage-heading">
+          <h2 id="etapa-2-title">Comping</h2>
+          <p class="stage-lead">Mit dem geordneten Material wurde jeder Track zu einem Puzzle aus Interpretationen. Jeder Track musste abschnittsweise gehört werden, um die beste Energie des jeweiligen Instruments zu behalten und die Phrasen ohne Nähte zu verbinden.</p>
+        </div>
+        <button type="button" class="stage-listen" data-listen="1"><i class="fas fa-play"></i> Diese Etappe hören</button>
+      </header>
+      <div class="stage-body">
+        <div class="stage-copy">
+          <p>Das Comping erfolgte Track für Track und abschnittsweise. Der Haupt-Take wurde nicht auf einmal gewählt, sondern Phrase für Phrase aufgebaut – mit dem Gehör als Schiedsrichter und der Tempo-Map als Referenz.</p>
+          <ul class="stage-list">
+            <li><strong>Auswahl pro Track.</strong> Jeder Take innerhalb jedes Tracks wurde analysiert, um den Abschnitt mit der besten Energie und Interpretation des jeweiligen Instruments zu finden, bevor der Haupt-Layer aufgebaut wurde.</li>
+            <li><strong>Zusammenbau.</strong> Mit dem <strong>Comping-Werkzeug</strong> wurden die besten Phrasen aus den unteren Layern gemalt und in den Haupt-Layer gehoben; <strong>automatische Crossfades</strong> glätteten die Übergänge ohne Klicks oder Atemunterbrechungen.</li>
+            <li><strong>Anpassung an die Map.</strong> Mit <strong>Bend Markern</strong> und dem Synchronisationspunkt wurden die anderen Takes exakt an die Tempo-Map der Referenz angepasst; die meisten Dehnungen sollten leicht bleiben (grün/grau), um Artefakte zu vermeiden.</li>
+            <li><strong>Marimba.</strong> Der Marimba-Track wurde aus zwei Gründen verworfen: zu geringes Signal-Bleed-Verhältnis und eine Intonation, die bis zu 1,5 Halbtöne abwich.</li>
+            <li><strong>Gitarre.</strong> Bevorzugt wurden die <strong>Gitarren-Takes 5–8</strong>, obwohl sie gedrucktes Reverb enthielten.</li>
+          </ul>
+        </div>
+        <figure class="stage-gallery" data-gallery data-base="../Config/MP/Violencia/Capturas/Etapa-02/" data-count="20" data-stage-name="Comping" data-alt-template="Comping: Screenshot {n} von 20">
+          <div class="gallery-frame">
+            <img class="gallery-layer is-front" src="../Config/MP/Violencia/Capturas/Etapa-02/01.jpg" alt="Comping: Screenshot 1 von 20" width="960" height="540" loading="eager">
+            <img class="gallery-layer" alt="" width="960" height="540" loading="lazy" aria-hidden="true">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ETAPPE 3 -->
+    <section class="stage" id="etapa-3" data-stage-section="2" aria-labelledby="etapa-3-title">
+      <header class="stage-head">
+        <div class="stage-number" aria-hidden="true">03</div>
+        <div class="stage-heading">
+          <h2 id="etapa-3-title">Bereinigung</h2>
+          <p class="stage-lead">Die Interpretation war nun zusammengesetzt, doch der Raum war in jedem Mikrofon noch präsent. Bleed und Rauschen mussten reduziert, Reparaturen erledigt und das Material ohne Verlust der musikalischen Luft für den Mix vorbereitet werden.</p>
+        </div>
+        <button type="button" class="stage-listen" data-listen="2"><i class="fas fa-play"></i> Diese Etappe hören</button>
+      </header>
+      <div class="stage-body">
+        <div class="stage-copy">
+          <p>Die Bereinigung erfolgte mit chirurgischem Urteil: absenken, ohne die Luft abzuschneiden; reparieren, ohne zu robotisieren; und die Geste der Interpretation bewahren. Zugleich war es der Moment, Klavier und Marimba zu entwerfen und aufzunehmen, die die Instrumentierung vervollständigten.</p>
+          <ul class="stage-list">
+            <li><strong>Bleed.</strong> Mit <strong>Expansern und Gates</strong> wurde das Bleed abgesenkt, wenn die Hauptquelle schwieg, ohne unnatürliche Schnitte zu erzeugen.</li>
+            <li><strong>Subtraktiver EQ.</strong> <strong>Aggressive HPFs</strong> auf Trompeten und Gesang, mit Absenkung unter 100–120 Hz, entfernten das Dröhnen von Bass und Kick; <strong>LPFs</strong> auf Kick und Timbales dämpften Glocken und Bläser, die eindrangen.</li>
+            <li><strong>Rauschen und Stille.</strong> <strong>Manuelle spektrale Reparatur</strong> und Stille-Bereinigung mit <strong>Strip Silence</strong> kamen zum Einsatz. Auf der Gitarre behob <strong>iZotope RX</strong> ein dauerhaftes elektrisches Leitungsrauschen – vermutlich durch schlechte Erdung oder ein unsymmetrisches Signal – sowie ständige Klicks.</li>
+            <li><strong>Anschlag, Synchronisation und Intonation.</strong> Diese wurden in mehreren Bläser- und Gesangspassagen angepasst. Bei den zwei Trompeten war eine getrennte Korrektur nicht immer möglich: Durch das Bleed sind beide in jedem Mikrofon zu hören, und jede individuelle Korrektur würde Artefakte erzeugen.</li>
+            <li><strong>Gain Staging.</strong> Die Eingangspegel wurden mit <strong>RMS- und LUFS-Messung</strong> normalisiert, damit jeder Kanal und jedes Plugin ein optimales Headroom-Signal um <strong>−18 dBFS</strong> erhielt, bevor der Mix begann.</li>
+          </ul>
+        </div>
+        <figure class="stage-gallery" data-gallery data-base="../Config/MP/Violencia/Capturas/Etapa-03/" data-count="20" data-stage-name="Bereinigung" data-alt-template="Bereinigung: Screenshot {n} von 20">
+          <div class="gallery-frame">
+            <img class="gallery-layer is-front" src="../Config/MP/Violencia/Capturas/Etapa-03/01.jpg" alt="Bereinigung: Screenshot 1 von 20" width="960" height="540" loading="eager">
+            <img class="gallery-layer" alt="" width="960" height="540" loading="lazy" aria-hidden="true">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ETAPPE 4 -->
+    <section class="stage" id="etapa-4" data-stage-section="3" aria-labelledby="etapa-4-title">
+      <header class="stage-head">
+        <div class="stage-number" aria-hidden="true">04</div>
+        <div class="stage-heading">
+          <h2 id="etapa-4-title">Mix</h2>
+          <p class="stage-lead">Der Mix baute Balance und Stereobild des Orchesters: Stimme und Bass in der Mitte, Klavier und Congas links, Timbales, Glocken und Posaune rechts, Bläser und Backing Vocals behutsam geöffnet.</p>
+        </div>
+        <button type="button" class="stage-listen" data-listen="3"><i class="fas fa-play"></i> Diese Etappe hören</button>
+      </header>
+      <div class="stage-body">
+        <div class="stage-copy">
+          <p>Die Balance entstand in Schichten mit der Tiefe als Kriterium: zuerst das rhythmische Zentrum, dann die Harmonie und schließlich der Glanz der Bläser und die Stimme. Der Mix sollte breit klingen, ohne den Punch zu verlieren.</p>
+          <ul class="stage-list">
+            <li><strong>Stereobild.</strong> Mit <strong>Panning und Modulation</strong> wurden Raum und Tiefe aufgebaut: Stimme und Bass in der Mitte; Klavier und Congas links; Timbales, Glocken und Posaune rechts; Bläser und Backing Vocals dezent geöffnet für Breite.</li>
+            <li><strong>Stimme.</strong> <strong>Serielle Kompression</strong> – mal sanft, mal hart – kontrollierte die Dynamik, <strong>EQ</strong> im Bereich von 150–300 Hz gab Körper, leichte Sättigung machte sie voller und Raum-Reverb sorgte für Tiefe und Präsenz.</li>
+            <li><strong>Rhythmus und Tiefton.</strong> Die Kick wurde mit Kompression und Sättigung für Punch bearbeitet; <strong>dynamisches Sidechain mit Pro-Q 3</strong> ließ die Kick den Bass anschieben und vermied Tiefton-Kollisionen.</li>
+            <li><strong>Raum.</strong> Die Reverbs gingen auf <strong>getrennte Busse</strong> – Stimme und Bläser auf den einen, Klavier und Gitarre auf den anderen –, mit gefilterten Tiefen und Höhen, damit der Mix sauber blieb.</li>
+            <li><strong>Balance.</strong> Mit <strong>Fadern und Messung</strong> wurde das Ganze ausbalanciert, um die Hierarchie zwischen Rhythmus, Harmonie und Stimme vor dem Mastering festzulegen.</li>
+          </ul>
+        </div>
+        <figure class="stage-gallery" data-gallery data-base="../Config/MP/Violencia/Capturas/Etapa-04/" data-count="20" data-stage-name="Mix" data-alt-template="Mix: Screenshot {n} von 20">
+          <div class="gallery-frame">
+            <img class="gallery-layer is-front" src="../Config/MP/Violencia/Capturas/Etapa-04/01.jpg" alt="Mix: Screenshot 1 von 20" width="960" height="540" loading="eager">
+            <img class="gallery-layer" alt="" width="960" height="540" loading="lazy" aria-hidden="true">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ETAPPE 5 -->
+    <section class="stage" id="etapa-5" data-stage-section="4" aria-labelledby="etapa-5-title">
+      <header class="stage-head">
+        <div class="stage-number" aria-hidden="true">05</div>
+        <div class="stage-heading">
+          <h2 id="etapa-5-title">Mastering</h2>
+          <p class="stage-lead">Das Mastering suchte Zusammenhalt und Spitzenkontrolle: Das Orchester sollte wie ein Körper klingen, ohne Clipping und mit einem stimmigen Pegel für die Lieferung.</p>
+        </div>
+        <button type="button" class="stage-listen" data-listen="4"><i class="fas fa-play"></i> Diese Etappe hören</button>
+      </header>
+      <div class="stage-body">
+        <div class="stage-copy">
+          <p>Es ging nicht darum, lauter zu machen, sondern das Ganze zu verbinden, das Ceiling zu kontrollieren und den Pegel für den Export vorzubereiten.</p>
+          <ul class="stage-list">
+            <li><strong>Spitzenkontrolle.</strong> Ein <strong>Limiter</strong> im Hauptbus fing die problematischen Spitzen ab, die clippten, und hielt den <strong>True Peak</strong> unter 0 dB.</li>
+            <li><strong>Zusammenhalt.</strong> <strong>Sanfte Kompression mit niedrigem Ratio</strong> auf dem Master verband alle Instrumente und gab ihnen klanglichen Zusammenhalt.</li>
+            <li><strong>Bandenbalance.</strong> <strong>Multiband-Kompression</strong> half, die passende Balance für diese Art von Orchester zu finden.</li>
+            <li><strong>Endpegel.</strong> Der Gesamtpegel wurde auf etwa <strong>−1 dB Headroom</strong> und eine Loudness von <strong>−14 LUFS integriert</strong> eingestellt, der üblichen Spotify-Referenz, bevor exportiert wurde.</li>
+            <li><strong>Export.</strong> Das <strong>Stereo-WAV mit 44,1 kHz / 24 Bit</strong> wurde als finale Lieferung exportiert.</li>
+          </ul>
+        </div>
+        <figure class="stage-gallery" data-gallery data-base="../Config/MP/Violencia/Capturas/Etapa-05/" data-count="20" data-stage-name="Mastering" data-alt-template="Mastering: Screenshot {n} von 20">
+          <div class="gallery-frame">
+            <img class="gallery-layer is-front" src="../Config/MP/Violencia/Capturas/Etapa-05/01.jpg" alt="Mastering: Screenshot 1 von 20" width="960" height="540" loading="eager">
+            <img class="gallery-layer" alt="" width="960" height="540" loading="lazy" aria-hidden="true">
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section class="download" id="descarga" aria-labelledby="download-title">
+      <div>
+        <p class="download-kicker">Endgültige Lieferung</p>
+        <h2 id="download-title">Master von „Violencia“</h2>
+        <p>Stereo-WAV · 44,1 kHz · 24 Bit · 3:00 · ~45 MB</p>
+      </div>
+      <a class="download-btn" href="../Config/MP/Violencia/Audio/05_Master_44.1kHz_24bit.wav" download>
+        <i class="fas fa-download"></i>
+        <span>Master herunterladen (WAV)<small>44,1 kHz / 24 Bit</small></span>
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <h1 style="text-decoration: underline;">Kontaktinformationen</h1>
+    <p class="in_line"><span class="icon"><i class="fas fa-map-marker-alt"></i></span>10829 Tempelhof-Schöneberg, Berlin, Deutschland.</p>
+    <p class="in_line"><span class="icon"><i class="fas fa-envelope"></i></span>saallansa@gmail.com</p>
+    <p class="in_line"><span class="icon" title="Telefon"><i class="fas fa-phone"></i></span>+49 176 63302948</p>
+    <p class="in_line"><span class="icon"><i class="fab fa-whatsapp"></i></span>+506 89171990</p>
+    <p class="in_line"><span class="icon"><i class="fab fa-facebook"></i></span><a href="https://www.facebook.com/profile.php?id=100015492180777" target="_blank" rel="noopener">Allan Vega</a></p>
+    <p class="in_line"><span class="icon"><i class="fab fa-instagram"></i></span><a href="https://www.instagram.com/allanvegav/" target="_blank" rel="noopener">Allan Vega</a></p>
+  </footer>
+
+  <audio id="audio-0" data-stage-audio="0" preload="auto" src="../Config/MP/Violencia/Audio/01_Pre-Comping.mp3"></audio>
+  <audio id="audio-1" data-stage-audio="1" preload="auto" src="../Config/MP/Violencia/Audio/02_Comping.mp3"></audio>
+  <audio id="audio-2" data-stage-audio="2" preload="auto" src="../Config/MP/Violencia/Audio/03_Limpieza.mp3"></audio>
+  <audio id="audio-3" data-stage-audio="3" preload="auto" src="../Config/MP/Violencia/Audio/04_Mezcla.mp3"></audio>
+  <audio id="audio-4" data-stage-audio="4" preload="auto" src="../Config/MP/Violencia/Audio/05_Master.mp3"></audio>
+
+  <noscript>
+    <p style="max-width: 1120px; margin: 0 auto 40px; padding: 0 24px; color: #d1d1d1; font-family: Arial, sans-serif; font-size: 14px;">
+      Aktiviere JavaScript, um die Zeitleiste und die animierten Galerien zu nutzen. Der Master kann weiterhin direkt über den Button „Master herunterladen (WAV)“ geladen werden.
+    </p>
+  </noscript>
+
+  <script src="../Config/proceso.js"></script>
+</body>
+</html>
