@@ -62,8 +62,8 @@
           </button>
           <div class="player-now">
             <span class="player-label">Escuchando ahora</span>
-            <strong id="playerTitle">Pre-Comping</strong>
-            <small id="playerSubtitle">Etapa 1 de 5 · Punto de partida</small>
+            <strong id="playerTitle">Masterización</strong>
+            <small id="playerSubtitle">Etapa 5 de 5 · Cohesión, techo y exportación</small>
           </div>
           <div class="player-progress">
             <span class="time" id="currentTime">0:00</span>
@@ -78,11 +78,11 @@
           </div>
         </div>
         <div class="stage-tabs" role="group" aria-label="Etapas de producción">
-          <button type="button" class="stage-tab" data-stage-tab="0" data-title="Pre-Comping" data-subtitle="Etapa 1 de 5 · Punto de partida" aria-pressed="true"><span class="num">01</span> Pre-Comping</button>
+          <button type="button" class="stage-tab" data-stage-tab="0" data-title="Pre-Comping" data-subtitle="Etapa 1 de 5 · Punto de partida" aria-pressed="false"><span class="num">01</span> Pre-Comping</button>
           <button type="button" class="stage-tab" data-stage-tab="1" data-title="Comping" data-subtitle="Etapa 2 de 5 · Ensamblaje de tomas" aria-pressed="false"><span class="num">02</span> Comping</button>
           <button type="button" class="stage-tab" data-stage-tab="2" data-title="Limpieza" data-subtitle="Etapa 3 de 5 · Ruido, bleed y afinación" aria-pressed="false"><span class="num">03</span> Limpieza</button>
           <button type="button" class="stage-tab" data-stage-tab="3" data-title="Mezcla" data-subtitle="Etapa 4 de 5 · Balance, espacio y dinámica" aria-pressed="false"><span class="num">04</span> Mezcla</button>
-          <button type="button" class="stage-tab" data-stage-tab="4" data-title="Masterización" data-subtitle="Etapa 5 de 5 · Cohesión, techo y exportación" aria-pressed="false"><span class="num">05</span> Masterización</button>
+          <button type="button" class="stage-tab" data-stage-tab="4" data-title="Masterización" data-subtitle="Etapa 5 de 5 · Cohesión, techo y exportación" aria-pressed="true"><span class="num">05</span> Masterización</button>
         </div>
         <p class="sr-only" id="playerStatus" aria-live="polite"></p>
       </div>
@@ -101,7 +101,7 @@
     </section>
 
     <!-- ETAPA 1 -->
-    <section class="stage is-active" id="etapa-1" data-stage-section="0" aria-labelledby="etapa-1-title">
+    <section class="stage" id="etapa-1" data-stage-section="0" aria-labelledby="etapa-1-title">
       <header class="stage-head">
         <div class="stage-number" aria-hidden="true">01</div>
         <div class="stage-heading">
@@ -221,7 +221,7 @@
     </section>
 
     <!-- ETAPA 5 -->
-    <section class="stage" id="etapa-5" data-stage-section="4" aria-labelledby="etapa-5-title">
+    <section class="stage is-active" id="etapa-5" data-stage-section="4" aria-labelledby="etapa-5-title">
       <header class="stage-head">
         <div class="stage-number" aria-hidden="true">05</div>
         <div class="stage-heading">
