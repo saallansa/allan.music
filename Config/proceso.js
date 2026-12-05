@@ -32,6 +32,12 @@
   if (!audios.length) return;
 
   var active = 0;
+  for (var i = 0; i < tabs.length; i += 1) {
+    if (tabs[i].getAttribute('aria-pressed') === 'true') {
+      active = i;
+      break;
+    }
+  }
   var switchToken = 0;
   var isSeeking = false;
   var lastVolume = 0.9;
